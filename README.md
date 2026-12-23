@@ -1,5 +1,4 @@
 
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1565C0,100:42A5F5&height=210&section=header&text=Asian%20Paints%20BI%20Suite&fontSize=46&fontColor=ffffff&animation=fadeIn&desc=Executive%20%7C%20Regional%20%7C%20Product%20%7C%20Dealer%20%7C%20Forecasting&descAlignY=62" alt="Asian Paints BI Suite banner" width="100%"/>
 
 
@@ -48,9 +47,16 @@ Leadership teams often track sales, dealers and products in separate reports. Th
 
 ## 🔍 Dashboard Deep Dive
 
+### 🏠 Home Page
+
+<img width="3840" height="2160" alt="Home Page" src="https://github.com/user-attachments/assets/d252bd80-b2af-49c7-98b2-5532dbde0259" />
+
+
 ### 1️⃣ Executive Overview
 
-![Executive Overview](assets/01-executive-overview.png)
+<img width="2688" height="1512" alt="Page 1" src="https://github.com/user-attachments/assets/49b6df99-8a4d-4ee9-be5b-77fcdda9eb85" />
+
+
 
 **Visuals:** KPI cards · revenue-by-region map · monthly revenue trend · revenue vs target combo chart · category treemap · executive scorecard
 
@@ -70,7 +76,8 @@ Leadership teams often track sales, dealers and products in separate reports. Th
 
 ### 2️⃣ Regional Performance
 
-![Regional Performance](assets/02-regional-performance.png)
+<img width="2688" height="1512" alt="Page 2" src="https://github.com/user-attachments/assets/d19816f8-bfc4-4f93-883c-fecf4cc18594" />
+
 
 **Visuals:** filled map · revenue by region · revenue by state · revenue vs target by region · state-by-region matrix
 
@@ -95,7 +102,8 @@ Leadership teams often track sales, dealers and products in separate reports. Th
 
 ### 3️⃣ Product Analytics
 
-![Product Analytics](assets/03-product-analytics.png)
+<img width="2688" height="1512" alt="Page 3" src="https://github.com/user-attachments/assets/e18eb2e1-a4fa-466d-ad4e-fa68bac9e4e3" />
+
 
 **Visuals:** top products by revenue · top products by profit · revenue vs profit scatter · inventory turnover by category · revenue by category donut
 
@@ -112,7 +120,7 @@ Leadership teams often track sales, dealers and products in separate reports. Th
 
 ### 4️⃣ Dealer Performance
 
-![Dealer Performance](assets/04-dealer-performance.png)
+<img width="2688" height="1512" alt="Page 4" src="https://github.com/user-attachments/assets/fbcf8937-2041-4b42-9ec5-7420be12a84d" />
 
 | Total Dealer Revenue | Total Dealers | Avg. Revenue per Dealer |
 |:---:|:---:|:---:|
@@ -134,7 +142,8 @@ Leadership teams often track sales, dealers and products in separate reports. Th
 
 ### 5️⃣ Trend and Forecasting
 
-![Trend and Executive Summary](assets/05-trend-forecasting.png)
+<img width="2688" height="1512" alt="Page 5" src="https://github.com/user-attachments/assets/29428ed5-d944-4a34-95a3-1d91c97794f3" />
+
 
 **Visuals:** current vs previous year revenue and profit · YoY growth trend · YTD cumulative view · revenue forecast with confidence band · product-level scorecard
 
